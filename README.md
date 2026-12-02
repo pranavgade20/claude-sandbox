@@ -1,5 +1,7 @@
 # claude-sandbox
 
+> **Superseded by [fen](https://github.com/pranavgade20/fen).** Fen runs Claude Code and Codex in isolated containers, with an audited network gateway, gated MCPs and resumable sessions. This repo is no longer maintained.
+
 Run [Claude Code](https://github.com/anthropics/claude-code) CLI in an isolated Docker container with `--dangerously-skip-permissions`.
 
 ## Setup
